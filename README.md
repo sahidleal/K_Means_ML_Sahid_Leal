@@ -99,6 +99,12 @@ class ExampleModel(Base):
     username: Mapped[str] = mapped_column(unique=True)
 ```
 
+## 📦 K-Means Clustering Project
+
+This project implements K-Means clustering on California Housing data to segment houses by geographic location and median income, followed by KNN classification validation. Trained models are saved in the `models/` directory.
+
+**Project Status:** ✅ Ready for delivery
+
 ## Working with Data
 
 You can place your raw datasets in the data/raw directory, intermediate datasets in data/interim, and processed datasets ready for analysis in data/processed.
